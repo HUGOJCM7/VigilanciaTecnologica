@@ -1,0 +1,15 @@
+# Rust
+/target
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.env
+
+# Scratch & Temporal
+/scratch/
+*.png
+!assets/
